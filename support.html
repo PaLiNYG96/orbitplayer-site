@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help &amp; Support – Orbit Player</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><a href="./">Orbit Player</a></header>
+<h1>Help &amp; Support</h1>
+<p class="muted">Orbit Player plays M3U / M3U8 playlists you provide. It does not include any channels.</p>
+
+<h2>Adding a playlist</h2>
+<ol>
+<li>Open <strong>Playlists</strong>.</li>
+<li>Paste the M3U URL from your provider. Xtream Codes style links (<code>get.php?username=…&amp;password=…&amp;type=m3u_plus</code>) work best: the app sorts them into Live TV, Movies and Series automatically.</li>
+<li>Tap <strong>Add &amp; load</strong>.</li>
+</ol>
+<p>Want to try the app first? Tap <strong>Load demo</strong> to add a playlist of free, openly licensed test streams (<a href="demo.m3u">demo.m3u</a>).</p>
+
+<h2>A channel won't play or keeps freezing</h2>
+<ul>
+<li>Many providers allow only one stream at a time. Close the app on your other devices.</li>
+<li>Increase <strong>Settings → Buffer size</strong> on slow connections.</li>
+<li>Some providers only accept certain players: try a different <strong>User agent</strong> in Settings.</li>
+<li>On Android, try the other player engine (VLC or ExoPlayer) in Settings, and turn hardware decoding off on emulators.</li>
+</ul>
+
+<h2>My playlist won't load</h2>
+<ul>
+<li>Check the URL in a browser: it should download a text file that starts with <code>#EXTM3U</code>.</li>
+<li>Check that your subscription hasn't expired. You can store the expiration date with each playlist.</li>
+<li>Use the reload button on Live TV, Movies or Series to refresh one section without losing the others.</li>
+</ul>
+
+<h2>Contact</h2>
+<div class="card">Report a problem or ask a question by opening an issue at <a href="https://github.com/PaLiNYG96/orbitplayer-site/issues">github.com/PaLiNYG96/orbitplayer-site/issues</a>. Please include your device, app version (Settings → About) and what happened, but never your playlist URL or password.</div>
+
+<nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="licenses.html">Open-source licenses</a></nav>
+</main>
+</body>
+</html>
